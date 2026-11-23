@@ -1,0 +1,15 @@
+# Virtual environments
+env/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local database and uploaded files
+*.sqlite3
+media/
+
+# Editor settings
+.vscode/
